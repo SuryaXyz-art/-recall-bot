@@ -1,0 +1,3 @@
+export { mastra } from "../index";
+
+
